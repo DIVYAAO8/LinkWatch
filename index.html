@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LinkWatch linked-device activity dashboard">
+    <title>LinkWatch | Linked Device Activity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="brand" aria-label="LinkWatch home">
+            <div class="brand-mark" aria-hidden="true">LW</div>
+            <div>
+                <h1>LinkWatch</h1>
+                <p>Linked Device Activity</p>
+            </div>
+        </div>
+        <div class="header-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            Dashboard online
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <section class="welcome-panel" aria-labelledby="dashboard-title">
+            <div>
+                <p class="eyebrow">Activity overview</p>
+                <h2 id="dashboard-title">Your linked devices</h2>
+                <p>Review Companion observations and clearly identified demo device activity.</p>
+            </div>
+            <div class="summary-count" aria-label="Number of linked devices">
+                <strong id="device-count">0</strong>
+                <span>Linked devices</span>
+            </div>
+        </section>
+
+        <section class="settings-grid" aria-label="Activity settings">
+            <article class="setting-card">
+                <div class="setting-icon privacy-icon" aria-hidden="true">V</div>
+                <div class="setting-copy">
+                    <h3>Show Linked Device Last Active</h3>
+                    <p>Control whether your latest activity is visible.</p>
+                </div>
+                <label class="toggle">
+                    <span class="visually-hidden">Show linked device last active</span>
+                    <input id="privacy-toggle" type="checkbox" checked>
+                    <span class="toggle-track" aria-hidden="true"></span>
+                </label>
+            </article>
+
+            <article class="setting-card">
+                <div class="setting-icon notification-icon" aria-hidden="true">N</div>
+                <div class="setting-copy">
+                    <h3>Activity notifications</h3>
+                    <p>Receive alerts for supported activity events.</p>
+                </div>
+                <label class="toggle">
+                    <span class="visually-hidden">Activity notifications</span>
+                    <input id="notification-toggle" type="checkbox" checked>
+                    <span class="toggle-track" aria-hidden="true"></span>
+                </label>
+            </article>
+        </section>
+
+        <section class="devices-section" aria-labelledby="devices-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">LinkWatch devices</p>
+                    <h2 id="devices-title">Linked devices</h2>
+                </div>
+                <button id="simulate-all" class="secondary-button" type="button">Mark demo devices active</button>
+            </div>
+            <div id="device-list" class="device-grid" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <div id="notification" class="notification" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
