@@ -21,8 +21,12 @@ LinkWatch is a privacy-focused Windows device activity monitoring application de
 - CSS
 - JavaScript
 
-## Project Structure
-- `backend/` – Backend application
+## Project Files
+- `backend-java.zip` – Backend Java source code
+- `backend-resources.zip` – Backend configuration and resources
+- `companion-src.zip` – Windows companion source code
+- `src.zip` – Additional backend source and test files
+- `pom.xml` – Maven project configuration
 - `index.html` – Dashboard interface
 - `script.js` – Dashboard functionality
 - `style.css` – Dashboard styling
@@ -32,3 +36,6 @@ LinkWatch is intended for consent-based activity monitoring on devices owned or 
 
 ## Project Status
 Prototype – functionality and testing are still being verified.
+
+## Author
+Mekala Divya Sree
