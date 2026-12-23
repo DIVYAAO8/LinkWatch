@@ -1,0 +1,25 @@
+﻿# Java / Maven build output
+**/target/
+**/build/
+*.class
+*.log
+
+# Windows installers and packaged applications
+*.msi
+*.exe
+*.dll
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
